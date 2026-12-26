@@ -1,0 +1,9 @@
+# ATML • Phase 1 FP32 production
+
+Use a fresh private Kaggle notebook, Internet on, one T4 in use. Attach the same private pytorch_model.bin dataset as the pilot. The notebook finds the file by name, size and fingerprint. All Phase 0 splits come from the pinned GitHub commit. No Drive or Hugging Face model download.
+
+Run all cells. For a persistent run choose Save Version and Save & Run All. Keep outputs private. Leave LOCAL and PREVIOUS as None for a new run. First verify the ten pilot checks and partner parity on 100 training questions. Generation starts automatically only on success. The partner implementation comes from the embedded cb/gpt2.py and deterministic subset of cb/sampling.py in the supplied 05–06 notebook. Same recovered backbone, independent model implementation, FP32 on both sides. Exact token IDs and relative Frobenius error ≤ 0.001 per trajectory are required. This does not reproduce old FP16 numerics.
+
+The first pilot shard is generated again. Each shard has a stable seed from the first 16 hex digits of SHA256(pool/split/index), with decimal indices. 100 questions maximum per shard. Effective batch 128. Per shard, open metadata.parquet and latents.npy together. Paths are relative to phase_01/split/seed_N/shard_NNN. Never use reference-derived columns as inference features.
+
+Expect COMPLETE, 509248 rows and 107 shards. Keep phase_01/ on Kaggle. Share only phase_01_review.zip for review. Do not commit outputs. Failure before setup may produce no report. For parity failure inspect baseline_parity.json. To resume in the same live session rerun only the last cell. To resume from persisted partial output attach that notebook output as input and set PREVIOUS to the absolute path of its phase_01 directory. Only verified, matching shards are copied. Lost temporary sessions cannot be restored without saved output.
