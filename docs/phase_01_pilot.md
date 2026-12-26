@@ -1,0 +1,10 @@
+# ATML • 01 FP32 pilot
+Import 01_FP32_GitHub_Pilot.ipynb into a fresh Kaggle GPU session. Enable Internet. No dataset attachment required. Fetches the checksum manifest, experiment config and train.jsonl from aitasaamjaf123/ATML-Project at commit b1833367b093cd07b15ccaef1be8c57f0850518f. Only the first 100 training rows enter generation. Start with Run All. Do not attach the test outputs. The notebook writes pilot.py in the working directory and runs a training-only pilot. It never starts production.
+
+Optional local checkpoint: set LOCAL to an attached folder containing the matching GPT-2 safetensors, tokenizer and config. Local revision is unverified. Default is the pinned HF revision. If access fails, check the repository and your own access. Do not paste credentials into the notebook.
+
+Optional deterministic_baseline.json maps at least two question IDs among the first 100 training rows to greedy completion ID lists including EOS if emitted, no input prefix, 16-token cap and dropout off. Use independently produced original code outputs. Without it, only the independent uncached recurrence is checked. Verify prompt newline, start/end markers and reference format (### followed by a space then value) against your original notebook before production.
+
+Inspect phase_01_pilot/pilot_report.json and raw examples. A failed check raises an exception. Review missing markers, stop rates, invalid parses, score spread and benchmark memory even after passing. Majority ignores invalid votes and breaks ties by first appearance. Throughput estimates exclude model setup and upload. Save the entire output privately for persistence. Reattach and copy a verified pilot folder to the working directory to resume across sessions. No automatic Drive upload. Keep generated data out of Git.
+
+The .py file in the repository bundle mirrors the embedded notebook source. Run in Kaggle with Python compatible with transformers 4.46.3 and the preinstalled CUDA torch. Restart a fresh session if transformers was imported before installation.
