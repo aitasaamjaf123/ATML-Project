@@ -1,6 +1,6 @@
 # ATML • Phase 1 FP32 production
 
-Use a fresh private Kaggle notebook, Internet on, one T4 in use. Attach the same private pytorch_model.bin dataset as the pilot. The notebook finds the file by name, size and fingerprint. All Phase 0 splits come from the pinned GitHub commit. No Drive or Hugging Face model download.
+Use a fresh private Kaggle notebook, Internet on, one T4 in use. Attach Coconut_Tokenizer.zip as a second private Kaggle dataset (auto-extraction is fine). Attach the same private pytorch_model.bin dataset as the pilot. The notebook finds the file by name, size and fingerprint. All Phase 0 splits come from the pinned GitHub commit. No Drive or Hugging Face model download.
 
 Run all cells. For a persistent run choose Save Version and Save & Run All. Keep outputs private. Leave LOCAL and PREVIOUS as None for a new run. First verify the ten pilot checks and partner parity on 100 training questions. Generation starts automatically only on success. The partner implementation comes from the embedded cb/gpt2.py and deterministic subset of cb/sampling.py in the supplied 05–06 notebook. Same recovered backbone, independent model implementation, FP32 on both sides. Exact token IDs and relative Frobenius error ≤ 0.001 per trajectory are required. This does not reproduce old FP16 numerics.
 
