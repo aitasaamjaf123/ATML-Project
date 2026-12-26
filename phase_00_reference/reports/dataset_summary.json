@@ -1,0 +1,30 @@
+{
+  "exact_overlap": 0,
+  "excluded_train_rows": 87,
+  "non_plain_numeric": {
+    "development": 0,
+    "gradient_audit": 0,
+    "gradient_calibration": 7,
+    "test": 0,
+    "train": 5,
+    "transfer": 0
+  },
+  "policy": "Casefold and collapse whitespace. Keep numeric variants and all answer formats. Family overlap is diagnostic only.",
+  "selected": {
+    "development": 300,
+    "gradient_audit": 512,
+    "gradient_calibration": 10000,
+    "test": 1319,
+    "train": 5000,
+    "transfer": 200
+  },
+  "source_counts": {
+    "test": 1319,
+    "train": 385620,
+    "valid": 500
+  },
+  "test_family_flags": [
+    602
+  ],
+  "total": 17331
+}

@@ -1,0 +1,16 @@
+left,right,exact_overlap,shared_family_count
+gradient_calibration,gradient_audit,0,0
+gradient_calibration,train,0,2
+gradient_calibration,development,0,0
+gradient_calibration,transfer,0,0
+gradient_calibration,test,0,0
+gradient_audit,train,0,1
+gradient_audit,development,0,0
+gradient_audit,transfer,0,0
+gradient_audit,test,0,0
+train,development,0,0
+train,transfer,0,0
+train,test,0,0
+development,transfer,0,0
+development,test,0,0
+transfer,test,0,0

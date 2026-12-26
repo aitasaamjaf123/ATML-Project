@@ -1,0 +1,15 @@
+{
+  "configs/experiment_config.json": "043790ab16ee1b874f5aecca9a9e4640b692361756cc75a83ad1a9140a567631",
+  "datasets/development.jsonl": "66a22c8eedbd8d6a015e67acf3fb22cd23402b66e016368e95a72e6a7f9a37a6",
+  "datasets/gradient_audit.jsonl": "8c51580b369ef039e774ba11c3c2f61c7eebf7c6c37493cc8e66d333d07a40cd",
+  "datasets/gradient_calibration.jsonl": "50af4cfaf411b6e77f39684c472a510f004345c11bc9cbafbf846c1a5ac5cbbd",
+  "datasets/test.jsonl": "3bc276efb159519f47cbbe022dfeeb6ebc0794ba1a711fed09e5ecc16b44905c",
+  "datasets/train.jsonl": "ad2a02fd60e3673cbeb38508e29b264611134569fcc4bca099c4f7cc85ae7de5",
+  "datasets/transfer.jsonl": "827adaf20b761f93c1e6eaebc400d709c5b388d0e762cc2fcfc6b25c6874aca7",
+  "manifests/excluded_train_ids.json": "2ff8a77f6bd1884334374acf2ea943c43271820d71f487dc5bbe25c6d9438cf9",
+  "manifests/family_mapping.csv": "3fa029a5e60824cc9b8d915e77bfd3971a5341f690b916ed8e42e080ae4f5d8a",
+  "manifests/overlap_audit.csv": "37521d9cc0f2c29ff9f64273881d427cd5314a26dc14d4918abf43a58c4ef59a",
+  "manifests/split_ids.json": "54c684e80db3f178cba3f1877a4fc60a26e0814e74eadbd4d38cd5a47ce67810",
+  "manifests/test_family_flags.json": "1e613704aaa0d4b8987c51ef4b9142d6fabdd723be37da92c853422ef3c3e648",
+  "reports/dataset_summary.json": "fd296939d56e2571f934795bf678914791deeefe735c7d8d073ec17ef2bd4a87"
+}

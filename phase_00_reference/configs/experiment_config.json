@@ -1,0 +1,74 @@
+{
+  "calibration": {
+    "attempts": 1,
+    "audit_questions": 512,
+    "dropout": 0,
+    "questions": 10000,
+    "retain_incorrect": true
+  },
+  "correctness": {
+    "aggregation": "geometric_mean",
+    "epsilon": 1e-06,
+    "exact_match_override": true,
+    "include_termination": true,
+    "method": "relative_probability_cosine",
+    "teacher_forcing": true
+  },
+  "dataset_seed": 1234,
+  "evaluation": {
+    "budgets": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "primary_budget": 32
+  },
+  "generation": {
+    "decoding": "greedy",
+    "dropout": 0.1,
+    "evaluation_attempts": 64,
+    "evaluation_seeds": [
+      0,
+      1,
+      2
+    ],
+    "retain_duplicates": true,
+    "train_attempts": 32,
+    "train_seeds": [
+      0
+    ]
+  },
+  "hidden_dimension": 768,
+  "indexing": "zero-based within source",
+  "latent_thoughts": 6,
+  "model": "UdeSA/coconut-0.2B-gsm8k-aug",
+  "model_revision": "95f2a10c456afd37129fd1e11eea1db4415223ac",
+  "source_hashes": {
+    "test": "e464efa2713fbcf423bdbfb482c543a6a086188c3d97c294b1d19a70c2a515e8",
+    "train": "0a3909a9e7d8d2f7ad6b8c7b5608aa744988d835f9bf874d4cf06ca77df6bf8c",
+    "valid": "04f9bddfe8ac4846571b1e2b612b289c95770b5012fdb34cc36a597b041afb87"
+  },
+  "source_urls": {
+    "test": "https://raw.githubusercontent.com/da03/Internalize_CoT_Step_by_Step/e06a32ee5e4cd117171daeb4755d2a97ece62761/data/gsm8k/test.txt",
+    "train": "https://media.githubusercontent.com/media/da03/Internalize_CoT_Step_by_Step/e06a32ee5e4cd117171daeb4755d2a97ece62761/data/gsm8k/train.txt",
+    "valid": "https://raw.githubusercontent.com/da03/Internalize_CoT_Step_by_Step/e06a32ee5e4cd117171daeb4755d2a97ece62761/data/gsm8k/valid.txt"
+  },
+  "subspaces": {
+    "center_gradients": false,
+    "energy_thresholds": [
+      0.9,
+      0.95,
+      0.99
+    ],
+    "fixed_ranks": [
+      64,
+      128
+    ],
+    "primary_energy_threshold": 0.95
+  },
+  "validation_seed": 34104
+}
